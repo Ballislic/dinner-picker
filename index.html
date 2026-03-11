@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Dinner Picker</title>
+</head>
+
+<body>
+
+<h1>What should we have for dinner</h1>
+
+<button onclick="pickDinner()">What is for dinner</button>
+
+<p id="result"></p>
+
+<script>
+
+let dinners = [
+"steak and salad",
+"butter chicken",
+"Chicken Alfredo",
+"Beef burgers",
+"Chicken burgers",
+"Beef tacos",
+"Lasagna",
+"smokies",
+"Burritos",
+"Chicken fajita",
+"Stir Fry",
+"whole bbq chicken",
+"pulled pork",
+"meatballs and rice",
+"penne w sausage",
+"home made mac and cheese",
+"chicken wings",
+"home made pizza",
+"chicken strips",
+"quesadilla",
+"beef dip",
+"chicken cordon blues",
+"Steak Fajita Bowls",
+"Crispy Chicken Thigh Rice Bowls",
+"Battered Fish & Fries",
+"Creamy Chicken Thigh Pasta",
+"Chicken Caesar wraps",
+"BBQ chicken sandwiches",
+"Korean beef bowls",
+"Garlic butter shrimp pasta",
+"Teriyaki chicken stir-fry noodles",
+"Baked ham + scalloped potatoes",
+"Shepherd’s pie",
+"Taquitos + guacamole",
+"Beef or chicken enchiladas",
+"Bulgogi beef",
+"Chicken souvlaki + pita + tzatziki",
+"meatloaf",
+"random pastas",
+"tikka masala",
+"chicken clubhouse",
+"homemade subway",
+"Crepes and bacon",
+"Korean ground beef bowls",
+"Carne asada tacos",
+"Barbacoa tacos",
+"Al pastor tacos",
+"bbq skewers",
+"grilled pork vermicelli",
+"french onion soup",
+"schnitzel",
+"grilled cheese and tomato soup",
+"Tandoori chicken"
+];
+
+function pickDinner() {
+
+let randomNumber = Math.floor(Math.random() * dinners.length);
+
+let dinner = dinners[randomNumber];
+
+document.getElementById("result").innerText = "Dinner tonight is: " + dinner;
+
+}
+
+</script>
+
+</body>
+
+</html>
